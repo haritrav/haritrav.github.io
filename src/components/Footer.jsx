@@ -1,4 +1,4 @@
-import { Github, Linkedin, BadgeCheck, Terminal } from 'lucide-react'
+import { Github, Linkedin, BadgeCheck, Terminal, Code2 } from 'lucide-react'
 import { PROFILE } from '../data/portfolioData'
 
 export default function Footer() {
@@ -48,6 +48,15 @@ export default function Footer() {
             className="p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-emerald-300 hover:border-emerald-400/40 transition-colors"
           >
             <BadgeCheck className="w-4 h-4" />
+          </a>
+          <a
+            href="https://leetcode.com/u/haritrav/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LeetCode Profile"
+            className="p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-amber-300 hover:border-amber-400/40 transition-colors"
+          >
+            <Code2 className="w-4 h-4" />
           </a>
         </div>
 

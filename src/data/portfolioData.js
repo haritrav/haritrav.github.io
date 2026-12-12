@@ -55,6 +55,16 @@ export const SOCIAL_PROFILES = [
       'Verify my earned digital badges, technical certifications, and skill credentials.',
     accent: 'emerald',
   },
+  {
+    id: 'leetcode',
+    platform: 'LeetCode',
+    handle: 'u/haritrav',
+    url: 'https://leetcode.com/u/haritrav/',
+    ctaLabel: 'View LeetCode Profile',
+    description:
+      'Track my data structures, algorithms, and SQL problem-solving practice on LeetCode.',
+    accent: 'amber',
+  },
 ];
 
 export const CONTACT_INFO = {
@@ -64,6 +74,7 @@ export const CONTACT_INFO = {
   location: 'Chennai, India',
   linkedinUrl: 'https://linkedin.com/in/haritra-venkat-b51817394',
   githubUrl: 'https://github.com/haritrav',
+  leetcodeUrl: 'https://leetcode.com/u/haritrav/',
 };
 
 export const ABOUT_HIGHLIGHTS = [

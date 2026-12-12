@@ -32,6 +32,7 @@ export default function ResumeModal({ open, onClose }) {
       `GitHub: ${CONTACT_INFO.githubUrl}`,
       `LinkedIn: ${CONTACT_INFO.linkedinUrl}`,
       `Credly: https://www.credly.com/user/haritra-venkat`,
+      `LeetCode: ${CONTACT_INFO.leetcodeUrl}`,
       '',
       'TECHNICAL SKILLS',
       ...SKILL_CATEGORIES.map(

@@ -16,10 +16,30 @@ import {
 import SectionHeader from './SectionHeader'
 import { SOCIAL_PROFILES, CONTACT_INFO } from '../data/portfolioData'
 
+function LeetCodeIcon({ className = 'w-5 h-5' }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      <path d="M16.5 4.5 9.2 11.8a2.5 2.5 0 0 0 0 3.5l3.5 3.5a2.5 2.5 0 0 0 3.5 0l2.3-2.3" />
+      <path d="M13 13.5h7" />
+      <path d="M7.5 8.5 5 11a2.5 2.5 0 0 0 0 3.5l2.5 2.5" />
+    </svg>
+  )
+}
+
 const SOCIAL_ICON_MAP = {
   github: Github,
   linkedin: Linkedin,
   credly: BadgeCheck,
+  leetcode: LeetCodeIcon,
 }
 
 const SOCIAL_THEME = {
@@ -43,6 +63,13 @@ const SOCIAL_THEME = {
     iconBox: 'bg-emerald-400/10 border-emerald-400/30 text-emerald-300',
     button:
       'bg-emerald-400/15 hover:bg-emerald-400 text-emerald-200 hover:text-slate-950 border-emerald-400/35',
+  },
+  amber: {
+    border: 'hover:border-amber-400/60',
+    glow: 'group-hover:shadow-[0_0_35px_-8px_rgba(251,191,36,0.45)]',
+    iconBox: 'bg-amber-400/10 border-amber-400/30 text-amber-300',
+    button:
+      'bg-amber-400/15 hover:bg-amber-400 text-amber-200 hover:text-slate-950 border-amber-400/35',
   },
 }
 
@@ -95,10 +122,10 @@ export default function ConnectAndContactSection() {
             index="06"
             eyebrow="Connect With Me"
             title="Verified Professional Profiles"
-            subtitle="Explore my code repositories, connect professionally on LinkedIn, and verify my digital credentials on Credly."
+            subtitle="Explore my code repositories, coding practice on LeetCode, LinkedIn profile, and verified Credly credentials."
           />
 
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {SOCIAL_PROFILES.map((profile, idx) => {
               const Icon = SOCIAL_ICON_MAP[profile.id] || ExternalLink
               const theme = SOCIAL_THEME[profile.accent] || SOCIAL_THEME.cyan
@@ -251,6 +278,28 @@ export default function ConnectAndContactSection() {
                   </div>
                 </div>
                 <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-cyan-300 shrink-0" />
+              </a>
+
+              <a
+                href={CONTACT_INFO.leetcodeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-between glass-panel rounded-3xl border border-slate-800/90 hover:border-amber-400/50 p-5 transition-all group"
+              >
+                <div className="flex items-center gap-3.5">
+                  <div className="p-2.5 rounded-2xl bg-amber-400/10 border border-amber-400/25 text-amber-300">
+                    <LeetCodeIcon className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <div className="text-xs font-mono uppercase tracking-wider text-slate-400">
+                      LeetCode
+                    </div>
+                    <div className="text-sm font-semibold text-white group-hover:text-amber-300 transition-colors">
+                      leetcode.com/u/haritrav
+                    </div>
+                  </div>
+                </div>
+                <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-amber-300 shrink-0" />
               </a>
 
               <div className="flex items-center gap-3 px-5 py-4 rounded-2xl bg-slate-900/50 border border-slate-800/80 text-sm text-slate-300">
