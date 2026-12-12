@@ -23,10 +23,10 @@ function DeveloperVisual() {
       className="relative w-full max-w-lg mx-auto lg:ml-auto"
     >
       {/* Ambient Orbital Glow */}
-      <div className="absolute -inset-4 bg-gradient-to-tr from-cyan-500/20 via-indigo-500/15 to-emerald-500/15 rounded-[2rem] blur-2xl opacity-70 animate-pulse-slow pointer-events-none" />
+      <div className="absolute -inset-4 bg-gradient-to-tr from-fuchsia-500/20 via-purple-500/15 to-amber-500/15 rounded-[2rem] blur-2xl opacity-70 animate-pulse-slow pointer-events-none" />
 
       {/* Outer Animated Frame */}
-      <div className="relative glass-panel rounded-3xl border border-slate-700/60 shadow-2xl shadow-cyan-950/30 overflow-hidden">
+      <div className="relative glass-panel rounded-3xl border border-slate-700/60 shadow-2xl shadow-purple-950/35 overflow-hidden">
         {/* Top Window Chrome */}
         <div className="flex items-center justify-between px-4 py-3 border-b border-slate-800/80 bg-slate-950/60">
           <div className="flex items-center gap-2">
@@ -214,8 +214,9 @@ export default function HeroSection({ onExploreWork, onOpenResume }) {
     >
       {/* Background Architectural Grid & Ambient Gradients */}
       <div className="absolute inset-0 bg-grid-pattern opacity-70 pointer-events-none" />
-      <div className="absolute -top-32 left-1/4 w-[28rem] h-[28rem] bg-cyan-500/15 rounded-full blur-[130px] pointer-events-none" />
-      <div className="absolute bottom-0 right-1/5 w-[26rem] h-[26rem] bg-indigo-500/15 rounded-full blur-[130px] pointer-events-none" />
+      <div className="absolute -top-32 left-1/4 w-[28rem] h-[28rem] bg-purple-600/18 rounded-full blur-[130px] pointer-events-none" />
+      <div className="absolute bottom-0 right-1/5 w-[26rem] h-[26rem] bg-rose-500/14 rounded-full blur-[130px] pointer-events-none" />
+      <div className="absolute top-1/3 right-1/3 w-[20rem] h-[20rem] bg-amber-500/10 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
@@ -248,7 +249,7 @@ export default function HeroSection({ onExploreWork, onOpenResume }) {
                 Hi, I&apos;m{' '}
                 <span className="text-gradient-cyan">Haritra Venkat</span>
               </h1>
-              <p className="font-display text-lg sm:text-xl lg:text-2xl font-medium text-cyan-300/95 tracking-tight">
+              <p className="font-display text-lg sm:text-xl lg:text-2xl font-medium text-fuchsia-300/95 tracking-tight">
                 {PROFILE.heroTagline}
               </p>
             </motion.div>
@@ -291,7 +292,7 @@ export default function HeroSection({ onExploreWork, onOpenResume }) {
               <button
                 type="button"
                 onClick={onExploreWork}
-                className="group inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl font-semibold text-sm sm:text-base bg-gradient-to-r from-cyan-400 to-indigo-500 text-slate-950 shadow-lg shadow-cyan-500/20 hover:shadow-cyan-400/35 hover:-translate-y-0.5 transition-all"
+                className="group inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl font-semibold text-sm sm:text-base bg-gradient-to-r from-fuchsia-400 via-purple-400 to-amber-300 text-slate-950 shadow-lg shadow-fuchsia-500/20 hover:shadow-fuchsia-400/35 hover:-translate-y-0.5 transition-all"
               >
                 <span>Explore My Work</span>
                 <ArrowDownRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:translate-y-0.5" />

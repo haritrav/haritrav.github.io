@@ -39,7 +39,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen bg-[#04060C] text-slate-100 relative selection:bg-cyan-400/25 selection:text-cyan-200">
+    <div className="min-h-screen bg-[#09070D] text-slate-100 relative selection:bg-fuchsia-400/25 selection:text-fuchsia-200">
       <Navbar onOpenResume={handleOpenResume} />
 
       <main>

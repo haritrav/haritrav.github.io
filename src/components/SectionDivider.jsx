@@ -9,11 +9,11 @@ export default function SectionDivider() {
           whileInView={{ scale: 1, opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="px-3 bg-[#04060C] flex items-center gap-1.5"
+          className="px-3 bg-[#09070D] flex items-center gap-1.5"
         >
-          <span className="w-1.5 h-1.5 rounded-full bg-cyan-400/50" />
-          <span className="w-6 h-px bg-gradient-to-r from-cyan-400/40 to-indigo-400/40" />
-          <span className="w-1.5 h-1.5 rounded-full bg-indigo-400/50" />
+          <span className="w-1.5 h-1.5 rounded-full bg-fuchsia-400/50" />
+          <span className="w-6 h-px bg-gradient-to-r from-fuchsia-400/40 to-amber-300/40" />
+          <span className="w-1.5 h-1.5 rounded-full bg-amber-300/50" />
         </motion.div>
       </div>
     </div>

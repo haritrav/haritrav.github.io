@@ -125,7 +125,7 @@ export default function ProjectPreviewModal({ project, onClose }) {
                 <button
                   type="button"
                   onClick={onClose}
-                  className="px-4 py-2.5 rounded-xl text-sm font-semibold bg-gradient-to-r from-cyan-400 to-indigo-500 text-slate-950"
+                  className="px-4 py-2.5 rounded-xl text-sm font-semibold bg-gradient-to-r from-fuchsia-400 via-purple-400 to-amber-300 text-slate-950"
                 >
                   Done
                 </button>

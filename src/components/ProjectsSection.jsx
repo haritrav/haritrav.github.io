@@ -181,7 +181,7 @@ export default function ProjectsSection() {
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-gradient-to-r from-cyan-400 to-indigo-500 text-slate-950 hover:shadow-lg hover:shadow-cyan-500/20 transition-all"
+                      className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-gradient-to-r from-fuchsia-400 via-purple-400 to-amber-300 text-slate-950 hover:shadow-lg hover:shadow-fuchsia-500/20 transition-all"
                     >
                       <span>Live Demo</span>
                       <ExternalLink className="w-4 h-4" />

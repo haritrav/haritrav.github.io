@@ -67,7 +67,7 @@ export default function Navbar({ onOpenResume }) {
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-[#04060C]/80 backdrop-blur-xl border-b border-slate-800/70 shadow-lg shadow-black/25'
+          ? 'bg-[#09070D]/85 backdrop-blur-xl border-b border-slate-800/70 shadow-lg shadow-black/30'
           : 'bg-transparent border-b border-transparent'
       }`}
     >
@@ -82,12 +82,12 @@ export default function Navbar({ onOpenResume }) {
             }}
             className="group flex items-center gap-2.5 focus:outline-none"
           >
-            <div className="relative flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-cyan-400/20 to-indigo-500/20 border border-cyan-400/30 group-hover:border-cyan-300/60 transition-colors">
-              <Terminal className="w-4 h-4 text-cyan-300" />
+            <div className="relative flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-fuchsia-400/20 to-amber-400/20 border border-fuchsia-400/30 group-hover:border-fuchsia-300/60 transition-colors">
+              <Terminal className="w-4 h-4 text-fuchsia-300" />
             </div>
             <div className="flex flex-col">
               <span className="font-display font-bold text-sm sm:text-base tracking-wider text-white">
-                HARITRA<span className="text-cyan-400">.</span>
+                HARITRA<span className="text-fuchsia-400">.</span>
               </span>
               <span className="font-mono text-[10px] tracking-widest text-slate-400 uppercase hidden sm:block">
                 ECE · Software Dev
@@ -151,7 +151,7 @@ export default function Navbar({ onOpenResume }) {
       {/* Scroll Progress Indicator */}
       <motion.div
         style={{ scaleX }}
-        className="h-[2px] bg-gradient-to-r from-cyan-400 via-indigo-400 to-emerald-400 origin-left"
+        className="h-[2px] bg-gradient-to-r from-fuchsia-400 via-purple-400 to-amber-300 origin-left"
       />
 
       {/* Mobile Menu Drawer */}
@@ -162,7 +162,7 @@ export default function Navbar({ onOpenResume }) {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25 }}
-            className="lg:hidden overflow-hidden bg-[#060A14]/95 backdrop-blur-2xl border-b border-slate-800/80"
+            className="lg:hidden overflow-hidden bg-[#0D0A14]/95 backdrop-blur-2xl border-b border-slate-800/80"
           >
             <nav aria-label="Mobile Navigation" className="px-4 py-4 space-y-1">
               {NAV_LINKS.map((link) => {
@@ -193,7 +193,7 @@ export default function Navbar({ onOpenResume }) {
                     setMobileOpen(false)
                     onOpenResume()
                   }}
-                  className="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-sm font-semibold bg-gradient-to-r from-cyan-400 to-indigo-500 text-slate-950"
+                  className="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-sm font-semibold bg-gradient-to-r from-fuchsia-400 via-purple-400 to-amber-300 text-slate-950"
                 >
                   <FileText className="w-4 h-4" />
                   <span>Download Resume</span>

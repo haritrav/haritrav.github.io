@@ -371,7 +371,7 @@ export default function ConnectAndContactSection() {
 
                   <button
                     type="submit"
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-2xl text-sm font-semibold bg-gradient-to-r from-cyan-400 to-indigo-500 text-slate-950 hover:shadow-lg hover:shadow-cyan-500/25 hover:-translate-y-0.5 transition-all"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-2xl text-sm font-semibold bg-gradient-to-r from-fuchsia-400 via-purple-400 to-amber-300 text-slate-950 hover:shadow-lg hover:shadow-fuchsia-500/25 hover:-translate-y-0.5 transition-all"
                   >
                     <Send className="w-4 h-4" />
                     <span>Send Message</span>
