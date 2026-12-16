@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { X, Download, Printer, FileText, Info } from 'lucide-react'
+import { X, Download, Printer, FileText, Info, ExternalLink } from 'lucide-react'
 import {
   PROFILE,
   CONTACT_INFO,
@@ -193,6 +193,15 @@ export default function ResumeModal({ open, onClose }) {
 
             {/* Footer Actions */}
             <div className="flex flex-wrap items-center justify-end gap-3 px-6 py-4 border-t border-slate-800 bg-slate-950/70 shrink-0">
+              <a
+                href="./resume.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 transition-colors"
+              >
+                <ExternalLink className="w-4 h-4 text-fuchsia-300" />
+                <span>Open Shareable Page</span>
+              </a>
               <button
                 type="button"
                 onClick={() => window.print()}
