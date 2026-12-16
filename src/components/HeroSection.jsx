@@ -192,7 +192,7 @@ function DeveloperVisual() {
 
           {/* Interactive Tab Body */}
           {activeTab === 'developer' ? (
-            <div className="rounded-2xl bg-slate-950/75 border border-slate-800/90 p-4 font-mono text-xs sm:text-[13px] leading-relaxed space-y-1">
+            <div className="rounded-2xl bg-slate-950/75 border border-slate-800/90 p-4 font-mono text-xs sm:text-[13px] leading-relaxed space-y-1 overflow-x-auto">
               <div className="text-slate-500">{'// verified academic & engineering profile'}</div>
               <div>
                 <span className="text-fuchsia-400">const</span>{' '}
@@ -314,7 +314,7 @@ export default function HeroSection({ onExploreWork, onOpenResume }) {
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
           {/* Left Column: Intro & Academic Highlight Cards */}
-          <div className="lg:col-span-7 space-y-6">
+          <div className="lg:col-span-7 min-w-0 space-y-6">
             <motion.div
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
@@ -437,7 +437,7 @@ export default function HeroSection({ onExploreWork, onOpenResume }) {
           </div>
 
           {/* Right Column: Holographic Engineering Pass & Interactive Console */}
-          <div className="lg:col-span-5">
+          <div className="lg:col-span-5 min-w-0">
             <DeveloperVisual />
           </div>
         </div>
